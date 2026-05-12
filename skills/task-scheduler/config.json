@@ -1,0 +1,10 @@
+{
+  "timezone": "Asia/Shanghai",
+  "log_file": "./logs/scheduler.log",
+  "max_log_size": "10MB",
+  "notification": {
+    "enabled": true,
+    "method": "desktop",
+    "sound": true
+  }
+}
