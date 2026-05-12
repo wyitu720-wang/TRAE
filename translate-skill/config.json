@@ -1,0 +1,23 @@
+{
+  "default_provider": "libretranslate",
+  "default_target": "zh",
+  "default_source": "auto",
+  "providers": {
+    "libretranslate": {
+      "url": "https://libretranslate.de/translate",
+      "api_key": null
+    },
+    "google": {
+      "api_key": null
+    },
+    "deepl": {
+      "api_key": null,
+      "url": "https://api-free.deepl.com/v2/translate"
+    },
+    "baidu": {
+      "app_id": null,
+      "secret_key": null,
+      "url": "https://fanyi-api.baidu.com/api/trans/vip/translate"
+    }
+  }
+}
